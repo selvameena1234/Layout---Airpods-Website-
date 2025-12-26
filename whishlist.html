@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wishlist</title>
+    <link rel="stylesheet" href="whislist.css">
+
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="image 64.png" alt="logo">
+        <h2>Airnew</h2>
+    </div>
+
+    <div class="menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+ 
+<div class="profile-wrapper">
+  <img src="Photo by Clem Onojeghuo.png" id="profileBtn" class="profile-img" />
+
+  <div class="account-dropdown" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="account.html">Account Information</a>
+    <a href="order.html">My order</a>
+    <a href="#">Tracking order</a>
+    <a href="passwordmanager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+  </div>
+</div>
+
+
+       <a href="whishlist.html"><img src="heart (3).png"></a></i>
+        <a href="order.html"><img src="cart (1).png"></a></i>
+        <img src="bell.png" alt="new"></i>
+    </div>
+    
+     
+
+</nav>
+      <br><br>
+
+
+<div class="header">
+    <div>Product</div>
+    <div>Names</div>
+    <div>Price</div>
+    <div>Date Added</div>
+    <div>Stock Status</div>
+</div>
+
+<div id="wishlistContainer"></div>
+
+<div class="bottom">
+    <h3>Wishlist link</h3>
+    <input type="text" id="wishlistLink" value="http://example.com">
+    <button class="btn" onclick="copyLink()">Copy link</button>
+
+    <div class="clear" onclick="clearWishlist()">Clear Wishlist</div>
+    <button class="btn">Add to Cart</button>
+</div>
+ <script>
+  const profileBtn = document.getElementById("profileBtn");
+  const accountMenu = document.getElementById("accountMenu");
+
+  profileBtn.addEventListener("click", () => {
+    accountMenu.style.display =
+      accountMenu.style.display === "block" ? "none" : "block";
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileBtn.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.style.display = "none";
+    }
+  });
+</script>
+<script>
+let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+const container = document.getElementById("wishlistContainer");
+
+function loadWishlist(){
+    container.innerHTML = "";
+
+    wishlist.forEach(item=>{
+        container.innerHTML += `
+        <div class="row">
+            <img src="${item.image || 'https://i.imgur.com/2yaf2wb.png'}" class="product-img">
+            <div class="name">${item.name}</div>
+            <div class="price">$${item.price}</div>
+            <div class="date">${item.date || '22 August 2025'}</div>
+            <div>
+                <span class="stock">InStock</span><br><br>
+                <button class="btn"><a href="order.html">Add to Cart</a></button>
+            </div>
+        </div>`;
+    });
+}
+
+function copyLink(){
+    const link = document.getElementById("wishlistLink");
+    link.select();
+    document.execCommand("copy");
+    alert("Wishlist link copied!");
+}
+
+function clearWishlist(){
+    localStorage.removeItem("wishlist");
+    wishlist = [];
+    loadWishlist();
+}
+
+loadWishlist();
+</script>
+ <br><br>
+    <footer>
+
+        <div class="footer-top">
+
+            <div class="footer-logo">
+                <img src="image 64.png" alt="Airnew">
+                <h2>Airnew</h2>
+            </div>
+
+            <div class="footer-col">
+                <h3>Customer service</h3>
+                <ul>
+                    <li>My Account</li>
+                    <li>Checkup</li>
+                    <li>FAQ</li>
+                    <li>Return</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Company</h3>
+                <ul>
+                    <li>About us</li>
+                    <li>Blogs</li>
+                    <li>Contact us</li>
+                    <li>Policy</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our information</h3>
+                <ul>
+                    <li>Privacy</li>
+                    <li>Terms & Condition</li>
+                    <li>Customer Feedback</li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col contact">
+                <h3>Contact</h3>
+                <p>Mobile: 123-456-789</p>
+                <p>Email_Airnew@gmail.com</p>
+                <p>Address : 12, north city-001</p>
+
+                <div class="social">
+                    <a href="#"><img src="whatsapp.avif" alt="new"></a>
+                    <a href="#"><img src="fb.webp"></a>
+                    <a href="#"><img src="insta.jpg"></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 airnew.co. All rights reserved.<br><br>
+            <a href="#">Terms & Conditions</a> |
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </footer>
+</body>
+</html>

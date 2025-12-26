@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Section</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+   <div class="logo">
+        <img src="image 64.png" alt="logo">
+        <h2>Airnew</h2>
+    </div>
+
+    
+    <div class="menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+    
+ 
+    
+    <div class="profile-wrapper">
+  <img src="Photo by Clem Onojeghuo.png" id="profileBtn" class="profile-img" />
+
+  <div class="account-dropdown" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="account.html">Account Information</a>
+    <a href="order.html">My order</a>
+    <a href="#">Tracking order</a>
+    <a href="passwordmanager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+  </div>
+</div>
+       <a href="whishlist.html"><img src="heart (3).png"></a></i>
+        <a href="order.html"><img src="cart (1).png"></a></i>
+        <img src="bell.png" alt="new"></i>
+    </div>
+    
+     
+
+</nav>
+      <br><br>
+    <section class="contact-section">
+        <h1 class="main-title">Contact us</h1>
+
+        <div class="banner-box">
+            <div class="image-container">
+                <img src="image 101.png" alt="Support Team">
+            </div>
+            <div class="text-content">
+                <h2>Have questions about AirPad? Need support or want to partner with us?</h2>
+                <p>Our team is ready to assist you anytime.</p>
+            </div>
+        </div>
+
+        <p class="description">
+            We're here to help you with your product needs, questions, or special requests. 
+            Whether you're tracking an order, need help choosing the perfect Airpads, 
+            or want something custom-made — we'd love to hear from you!
+        </p>
+    </section>
+<br><br>
+
+
+    <section class="support-container">
+        <div class="support-info">
+            <div class="info-block">
+                <h3>Phone Support: <i class="fas fa-phone-alt"></i></h3>
+                <p>+91 98765 43210 (Mon–Sat, 9 AM – 7 PM IST)</p>
+            </div>
+
+            <div class="info-block">
+                <h3>Email Support: <i class="fas fa-envelope"></i></h3>
+                <p>support@airpad.com (For product queries & help)</p>
+                <p>business@airpad.com (For partnerships & collaborations)</p>
+            </div>
+
+            <div class="social-block">
+                <h3>Follow on :</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i> [Facebook]</a> |
+                    <a href="#"><i class="fab fa-instagram"></i> [Instagram]</a> |
+                    <a href="#"><i class="fab fa-twitter"></i> [Twitter]</a> |
+                    <a href="#"><i class="fab fa-youtube"></i> [YouTube]</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-box">
+            <form>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <div class="form-footer">
+                    <button type="submit" class="send-btn">SEND</button>
+                </div>
+            </form>
+        </div>
+    </section>
+<br><br>
+<footer>
+
+    <div class="footer-top">
+
+    
+        <div class="footer-logo">
+            <img src="image 64.png" alt="Airnew">
+            <h2>Airnew</h2>
+        </div>
+
+           <div class="footer-col">
+            <h3>Customer service</h3>
+            <ul>
+                <li>My Account</li>
+                <li>Checkup</li>
+                <li>FAQ</li>
+                <li>Return</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li>About us</li>
+                <li>Blogs</li>
+                <li>Contact us</li>
+                <li>Policy</li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-col">
+            <h3>Our information</h3>
+            <ul>
+                <li>Privacy</li>
+                <li>Terms & Condition</li>
+                <li>Customer Feedback</li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-col contact">
+            <h3>Contact</h3>
+            <p>Mobile: 123-456-789</p>
+            <p>Email_Airnew@gmail.com</p>
+            <p>Address : 12, north city-001</p>
+
+            <div class="social">
+                <a href="#"><img src="whatsapp.avif"></a>
+                <a href="#"><img src="fb.webp"></a>
+                <a href="#"><img src="insta.jpg"></a>
+            </div>
+        </div>
+
+    </div>
+
+        <div class="footer-bottom">
+        © 2025 airnew.co. All rights reserved.<br><br>
+        <a href="#">Terms & Conditions</a> |
+        <a href="#">Privacy Policy</a>
+    </div>
+
+</footer>
+   <script>
+  const profileBtn = document.getElementById("profileBtn");
+  const accountMenu = document.getElementById("accountMenu");
+
+  profileBtn.addEventListener("click", () => {
+    accountMenu.style.display =
+      accountMenu.style.display === "block" ? "none" : "block";
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileBtn.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.style.display = "none";
+    }
+  });
+</script>
+</body>
+</html>
+

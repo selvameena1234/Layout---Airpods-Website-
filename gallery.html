@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <link rel="stylesheet" href="gallery.css">
+
+    <title>Airpad Gallery</title>
+    
+      
+    
+</head>
+<body>
+    
+<nav class="navbar">
+
+      <div class="logo">
+        <img src="image 64.png" alt="logo">
+        <h2>Airnew</h2>
+    </div>
+
+       <div class="menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+     
+    
+    <div class="profile-wrapper">
+  <img src="Photo by Clem Onojeghuo.png" id="profileBtn" class="profile-img" />
+
+  <div class="account-dropdown" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="account.html">Account Information</a>
+    <a href="order.html">My order</a>
+    <a href="">Tracking order</a>
+    <a href="passwordmanager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+  </div>
+</div>
+        <a href="whishlist.html"><img src="heart (3).png"></a></i>
+        <a href="order.html"><img src="cart (1).png"></a></i>
+        <img src="bell.png" alt="new"></i>
+    </div>
+    
+     
+
+</nav>
+      <br><br>
+
+<div class="container">
+
+       <div class="gallery-header">
+        <h1>Our Airpad Gallery</h1>
+        <p>
+            Discover the sleek design, premium build, and ultimate comfort of AirPad
+            through our curated gallery.
+        </p>
+    </div>
+
+    
+    <div class="gallery-content">
+
+       
+        <div class="text-section">
+            <h3>In-Use Gallery</h3>
+            <p>
+                Stay Connected Anytime, Anywhere<br>
+                AirPad Moves With Your Lifestyle
+            </p>
+
+            <h3>Close-up Details</h3>
+            <p>
+                Precision Engineering, Inside & Out<br>
+                Every Curve Designed for You
+            </p>
+        </div>
+
+              <div class="image-section">
+            <img src="image 67.png" alt="Airpad Headphones">
+        </div>
+
+    </div>
+
+</div>
+<br><br>
+
+    
+
+<div class="container">
+
+    <div class="showcase">
+
+     
+        <div class="info">
+            <h2>Lifestyle Shots</h2>
+            <p>
+                Seamless Fit for Work, Play & Travel<br>
+                Your Everyday Comfort Partner
+            </p>
+        </div>
+
+           <div class="center">
+            <img src="image 73.png" alt="Airpad Headphones">
+            <h3>Airpad 3rd Generation</h3>
+
+            <div class="review">
+                ★ <span>4.8</span>
+            </div>
+        </div>
+
+           <div class="info">
+            <h2>Product Showcase</h2>
+            <p>
+                Minimalist Design, Maximum Impact<br>
+                Crafted for Elegance & Durability
+            </p>
+        </div>
+
+    </div>
+
+    
+    <div class="bottom">
+        <img src="image 82.png" alt="Neckband">
+        <img src="image 77.png" alt="Wireless Earbuds">
+    </div>
+
+</div>
+
+<footer>
+
+    <div class="footer-top">
+
+          <div class="footer-logo">
+            <img src="image 64.png" alt="Airnew">
+            <h2>Airnew</h2>
+        </div>
+
+           <div class="footer-col">
+            <h3>Customer service</h3>
+            <ul>
+                <li>My Account</li>
+                <li>Checkup</li>
+                <li>FAQ</li>
+                <li>Return</li>
+            </ul>
+        </div>
+
+            <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li>About us</li>
+                <li>Blogs</li>
+                <li>Contact us</li>
+                <li>Policy</li>
+            </ul>
+        </div>
+
+          <div class="footer-col">
+            <h3>Our information</h3>
+            <ul>
+                <li>Privacy</li>
+                <li>Terms & Condition</li>
+                <li>Customer Feedback</li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-col contact">
+            <h3>Contact</h3>
+            <p>Mobile: 123-456-789</p>
+            <p>Email_Airnew@gmail.com</p>
+            <p>Address : 12, north city-001</p>
+
+            <div class="social">
+                <a href="#"><img src="whatsapp.avif" alt="new"></a>
+                <a href="#"><img src="fb.webp"></a>
+                <a href="#"><img src="insta.jpg"></a>
+            </div>
+        </div>
+
+    </div>
+
+        <div class="footer-bottom">
+        © 2025 airnew.co. All rights reserved.<br><br>
+        <a href="#">Terms & Conditions</a> |
+        <a href="#">Privacy Policy</a>
+    </div>
+
+</footer>
+    <script>
+  const profileBtn = document.getElementById("profileBtn");
+  const accountMenu = document.getElementById("accountMenu");
+
+  profileBtn.addEventListener("click", () => {
+    accountMenu.style.display =
+      accountMenu.style.display === "block" ? "none" : "block";
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileBtn.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.style.display = "none";
+    }
+  });
+</script>
+</body>
+</html>
+

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airnew Navbar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="logout.css">
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="image 64.png" alt="logo">
+        <h2>Airnew</h2>
+    </div>
+
+    <div class="menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+ 
+<div class="profile-wrapper">
+  <img src="Photo by Clem Onojeghuo.png" id="profileBtn" class="profile-img" />
+
+  <div class="account-dropdown" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="account.html">Account Information</a>
+    <a href="order.html">My order</a>
+    <a href="#">Tracking order</a>
+    <a href="passwordmanager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+  </div>
+</div>
+
+
+        <a href="whishlist.html"><img src="heart (3).png"></a></i>
+        <a href="order.html"><img src="cart (1).png"></a></i>
+        <img src="bell.png" alt="new"></i>
+    </div>
+    
+     
+
+</nav>
+      <br><br>
+      <script>
+  const profileBtn = document.getElementById("profileBtn");
+  const accountMenu = document.getElementById("accountMenu");
+
+  profileBtn.addEventListener("click", () => {
+    accountMenu.style.display =
+      accountMenu.style.display === "block" ? "none" : "block";
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileBtn.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.style.display = "none";
+    }
+  });
+</script>
+<br><br>
+<h1>My Account</h1>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <button class="menu-btn">Personal Information</button>
+            <button class="menu-btn">My Order</button>
+            <button class="menu-btn">Password Manager</button>
+            <button class="menu-btn active">Logout</button>
+        </div>
+
+        <div class="content">
+            <h2>Log Out</h2>
+            <p>Are you sure, you want to log out?</p>
+            <button class="logout-btn">Yes,Logout</button>
+        </div>
+
+    </div>
+
+    <br><br>
+<footer>
+
+    <div class="footer-top">
+
+          <div class="footer-logo">
+            <img src="image 64.png" alt="Airnew">
+            <h2>Airnew</h2>
+        </div>
+
+           <div class="footer-col">
+            <h3>Customer service</h3>
+            <ul>
+                <li>My Account</li>
+                <li>Checkup</li>
+                <li>FAQ</li>
+                <li>Return</li>
+            </ul>
+        </div>
+
+            <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li>About us</li>
+                <li>Blogs</li>
+                <li>Contact us</li>
+                <li>Policy</li>
+            </ul>
+        </div>
+
+          <div class="footer-col">
+            <h3>Our information</h3>
+            <ul>
+                <li>Privacy</li>
+                <li>Terms & Condition</li>
+                <li>Customer Feedback</li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-col contact">
+            <h3>Contact</h3>
+            <p>Mobile: 123-456-789</p>
+            <p>Email_Airnew@gmail.com</p>
+            <p>Address : 12, north city-001</p>
+
+            <div class="social">
+                <a href="#"><img src="whatsapp.avif" alt="new"></a>
+                <a href="#"><img src="fb.webp"></a>
+                <a href="#"><img src="insta.jpg"></a>
+            </div>
+        </div>
+
+    </div>
+
+        <div class="footer-bottom">
+        © 2025 airnew.co. All rights reserved.<br><br>
+        <a href="#">Terms & Conditions</a> |
+        <a href="#">Privacy Policy</a>
+    </div>
+
+</footer>

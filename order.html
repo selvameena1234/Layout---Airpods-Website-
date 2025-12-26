@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wishlist</title>
+    <link rel="stylesheet" href="order.css">
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="image 64.png" alt="logo">
+        <h2>Airnew</h2>
+    </div>
+
+    <div class="menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+ 
+<div class="profile-wrapper">
+  <img src="Photo by Clem Onojeghuo.png" id="profileBtn" class="profile-img" />
+
+  <div class="account-dropdown" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="account.html">Account Information</a>
+    <a href="order.html">My order</a>
+    <a href="#">Tracking order</a>
+    <a href="passwordmanager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+  </div>
+</div>
+
+
+       <a href="whishlist.html"><img src="heart (3).png"></a></i>
+        <a href="order.html"><img src="cart (1).png"></a></i>
+        <img src="bell.png" alt="new"></i>
+    </div>
+    
+     
+
+</nav>
+      <br><br>
+      
+
+
+
+
+<div class="table-header">
+    <div>Product</div>
+    <div>Names</div>
+    <div>Quantity</div>
+    <div>Price</div>
+</div>
+
+
+<div class="cart-container">
+
+
+    <div>
+        <div class="product-row">
+            <img src="https://i.imgur.com/YZ6Xz9R.png" alt="">
+            <div class="product-name">Airpad Pro Earband</div>
+
+            <div class="qty-box">
+                <button onclick="changeQty(-1)">−</button>
+                <span id="qty">1</span>
+                <button onclick="changeQty(1)">+</button>
+            </div>
+
+            <div class="price">$<span id="price">29</span></div>
+        </div>
+
+        <div class="coupon">
+            <input type="text" id="coupon" placeholder="Couponcode">
+            <button onclick="applyCoupon()">Apply coupon</button>
+        </div>
+
+        <div class="clear" onclick="clearCart()">Clear Shopping cart</div>
+    </div>
+
+
+    <div class="summary">
+        <h2>Order Summary</h2>
+        <hr>
+
+        <div class="summary-row">
+            <span>Items</span>
+            <span id="items">1</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span>$<span id="subtotal">29</span></span>
+        </div>
+
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span>$0.00</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Taxes</span>
+            <span>$0.00</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Coupon Discount</span>
+            <span>-$<span id="discount">0</span></span>
+        </div>
+
+        <hr>
+
+        <div class="summary-row total">
+            <span>Total</span>
+            <span>$<span id="total">29</span></span>
+        </div>
+
+        <button class="checkout">Proceed to Checkout</button>
+    </div>
+
+</div>
+<button id="proceedBtn" class="proceed-btn"><a href="pay.html">Proceed 
+    to Pay</a></button>
+
+     <script>
+  const profileBtn = document.getElementById("profileBtn");
+  const accountMenu = document.getElementById("accountMenu");
+
+  profileBtn.addEventListener("click", () => {
+    accountMenu.style.display =
+      accountMenu.style.display === "block" ? "none" : "block";
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileBtn.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.style.display = "none";
+    }
+  });
+</script>
+
+<script>
+let qty = 1;
+let price = 29;
+let discount = 0;
+
+function updateUI(){
+    document.getElementById("qty").innerText = qty;
+    document.getElementById("items").innerText = qty;
+
+    let subtotal = qty * price;
+    document.getElementById("subtotal").innerText = subtotal;
+
+    document.getElementById("discount").innerText = discount;
+
+    let total = subtotal - discount;
+    document.getElementById("total").innerText = total;
+}
+
+function changeQty(value){
+    qty += value;
+    if(qty < 1) qty = 1;
+    updateUI();
+}
+
+function applyCoupon(){
+    let code = document.getElementById("coupon").value;
+    if(code === "SAVE200"){
+        discount = 2;
+        alert("Coupon Applied!");
+    } else {
+        discount = 0;
+        alert("Invalid Coupon");
+    }
+    updateUI();
+}
+
+function clearCart(){
+    qty = 1;
+    discount = 0;
+    document.getElementById("coupon").value = "";
+    updateUI();
+}
+
+updateUI();
+</script>
+
+</body>
+</html>

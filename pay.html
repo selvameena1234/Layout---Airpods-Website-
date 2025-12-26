@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment Section</title>
+  <link rel="stylesheet" href="pay.css">
+</head>
+<body>
+
+<h1 class="title">Payment Section</h1>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="image 64.png" alt="logo">
+        <h2>Airnew</h2>
+    </div>
+
+    <div class="menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="product.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+ 
+<div class="profile-wrapper">
+  <img src="Photo by Clem Onojeghuo.png" id="profileBtn" class="profile-img" />
+
+  <div class="account-dropdown" id="accountMenu">
+    <h3>My Accounts</h3>
+    <a href="account.html">Account Information</a>
+    <a href="order.html">My order</a>
+    <a href="#">Tracking order</a>
+    <a href="passwordmanager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+  </div>
+</div>
+
+
+        <a href="whishlist.html"><img src="heart (3).png"></a></i>
+        <a href="order.html"><img src="cart (1).png"></a></i>
+        <img src="bell.png" alt="new"></i>
+    </div>
+    
+     
+
+</nav>
+      <br><br>
+<div class="container">
+
+  <div class="product-img">
+    <img src="headphone.png" alt="Product">
+  </div>
+
+  <div class="product-details">
+    <h2>Product</h2>
+    <p>Airpad Pro Earband</p>
+
+    <h2>Date</h2>
+    <p>22 August 2025</p>
+
+    <h2>Price</h2>
+    <p class="price">$29</p>
+  </div>
+
+  <div class="order-summary">
+    <h2>Order Summary</h2>
+    <hr>
+
+    <div class="row link" data-action="items">
+      <span>Items</span>
+      <span>1</span>
+    </div>
+
+    <div class="row link" data-action="subtotal">
+      <span>Subtotal</span>
+      <span>$31</span>
+    </div>
+
+    <div class="row">
+      <span>Shipping</span>
+      <span>$0.00</span>
+    </div>
+
+    <div class="row">
+      <span>Taxes</span>
+      <span>$0.00</span>
+    </div>
+
+    <div class="row link" data-action="coupon">
+      <span>Coupon Discount</span>
+      <span>$200</span>
+    </div>
+
+    <hr>
+
+    <div class="row total">
+      <span>Total</span>
+      <span>$29</span>
+    </div>
+  </div>
+
+</div>
+<script>
+document.querySelectorAll(".order-summary .link").forEach(item => {
+  item.addEventListener("click", () => {
+    const action = item.dataset.action;
+
+    if (action === "items") {
+      alert("Redirecting to cart items...");
+    }
+
+    if (action === "subtotal") {
+      alert("Showing price breakdown...");
+    }
+
+    if (action === "coupon") {
+      alert("Apply or change coupon code");
+    }
+  });
+});
+</script>
+    <script>
+  const profileBtn = document.getElementById("profileBtn");
+  const accountMenu = document.getElementById("accountMenu");
+
+  profileBtn.addEventListener("click", () => {
+    accountMenu.style.display =
+      accountMenu.style.display === "block" ? "none" : "block";
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!profileBtn.contains(e.target) && !accountMenu.contains(e.target)) {
+      accountMenu.style.display = "none";
+    }
+  });
+</script>
+
+<br><br>
+
+
+<button id="proceedBtn" class="proceed-btn">Proceed to Pay</button>
+
+<div id="paymentBox" class="payment-box">
+  <div class="payment-header">
+    <span>Payment</span>
+    <span id="toggleIcon">▲</span>
+  </div>
+
+  <label class="pay-option">
+    <input type="radio" name="pay">
+    Google Pay
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="pay">
+    PhonePe
+  </label>
+
+  <label class="pay-option">
+    <input type="radio" name="pay">
+    Paytm
+  </label>
+
+  <button class="ok-btn"><a href="success.html" alt="new">
+    OK</a></button>
+</div>
+
+<script>
+  const proceedBtn = document.getElementById("proceedBtn");
+  const paymentBox = document.getElementById("paymentBox");
+
+  proceedBtn.addEventListener("click", () => {
+    paymentBox.style.display = "block";
+    paymentBox.scrollIntoView({ behavior: "smooth" });
+  });
+</script>
+
+    <br><br>
+<footer>
+
+    <div class="footer-top">
+
+          <div class="footer-logo">
+            <img src="image 64.png" alt="Airnew">
+            <h2>Airnew</h2>
+        </div>
+
+           <div class="footer-col">
+            <h3>Customer service</h3>
+            <ul>
+                <li>My Account</li>
+                <li>Checkup</li>
+                <li>FAQ</li>
+                <li>Return</li>
+            </ul>
+        </div>
+
+            <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li>About us</li>
+                <li>Blogs</li>
+                <li>Contact us</li>
+                <li>Policy</li>
+            </ul>
+        </div>
+
+          <div class="footer-col">
+            <h3>Our information</h3>
+            <ul>
+                <li>Privacy</li>
+                <li>Terms & Condition</li>
+                <li>Customer Feedback</li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-col contact">
+            <h3>Contact</h3>
+            <p>Mobile: 123-456-789</p>
+            <p>Email_Airnew@gmail.com</p>
+            <p>Address : 12, north city-001</p>
+
+            <div class="social">
+                <a href="#"><img src="whatsapp.avif" alt="new"></a>
+                <a href="#"><img src="fb.webp"></a>
+                <a href="#"><img src="insta.jpg"></a>
+            </div>
+        </div>
+
+    </div>
+
+        <div class="footer-bottom">
+        © 2025 airnew.co. All rights reserved.<br><br>
+        <a href="#">Terms & Conditions</a> |
+        <a href="#">Privacy Policy</a>
+    </div>
+
+</footer>
